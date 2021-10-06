@@ -31,16 +31,16 @@ When a contributor is nominated to become a committer, the following process wil
 
 Summary:
 
-Call a vote (example from PCDM project: [templates/committerVote.txt](https://gist.github.com/ruebot/fe176011a0afeac49f6e))
-Close a vote (example from PCDM project: [templates/closeCommitterVote.txt](https://gist.github.com/ruebot/2ac5487bb72ace366620))
-Invite the new committer (example from PCDM project: [templates/committerInvite.txt](https://gist.github.com/ruebot/c251607ae0ac80202fd6))
+- Call a vote (example from PCDM project: [templates/committerVote.txt](https://gist.github.com/ruebot/fe176011a0afeac49f6e))
+- Close a vote (example from PCDM project: [templates/closeCommitterVote.txt](https://gist.github.com/ruebot/2ac5487bb72ace366620))
+- Invite the new committer (example from PCDM project: [templates/committerInvite.txt](https://gist.github.com/ruebot/c251607ae0ac80202fd6))
 
 If they accept, then do:
 
-Add to Committer team of GitHub PAR organization
-Add to par-committers mailing list
-Add to committers wiki page: [PAR Committers](PAR Committers)
-Announce the new committer (example from PCDM project: [templates/committerAnnounce.txt](https://gist.github.com/ruebot/dd291406aa4d5e462878))
+- Add to Committer team of GitHub PAR organization
+- Add to par-committers mailing list
+- Add to committers wiki page: [PAR Committers](PAR Committers)
+- Announce the new committer (example from PCDM project: [templates/committerAnnounce.txt](https://gist.github.com/ruebot/dd291406aa4d5e462878))
 
 
 ***
