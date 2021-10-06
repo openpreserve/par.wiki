@@ -2,5 +2,5 @@
 - [Overview](Preservation Action Registries)
 
 ## Community Guidelines
-- [PAR Committers](PAR Committers)
-- [PAR Committers Process](PAR Committers Process)
+- [PAR Committers](https://github.com/openpreserve/par/wiki/PAR-Committers)
+- [PAR Committers Process](https://github.com/openpreserve/par/wiki/PAR-Committers-Process)
