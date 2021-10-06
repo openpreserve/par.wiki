@@ -43,4 +43,7 @@ Add to committers wiki page: [PAR Committers](PAR Committers)
 Announce the new committer (example from PCDM project: [templates/committerAnnounce.txt](https://gist.github.com/ruebot/dd291406aa4d5e462878))
 
 
+***
+
+
 This process, and wiki page, were inspired by the PCDM Project [Committers Process](https://github.com/duraspace/pcdm/wiki/PCDM-Committers-Process).
